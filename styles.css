@@ -1,0 +1,390 @@
+.container {
+  display: flex;
+}
+
+.dashboardd {
+  fill: white;
+  width: clamp(50px, calc(50px + 1vw), 100px);
+  height: auto;
+  margin-right: 12px;
+}
+
+.sidebar {
+  background-color: rgb(48, 120, 255);
+  min-height: 100vh;
+  width: clamp(260px, 20vw, 350px);
+}
+.sidebar > * {
+  color: white;
+  font-size: clamp(1rem, calc(1rem + 1vw), 3rem);
+  padding: 1rem;
+}
+
+.dashboard {
+  font-size: clamp(2rem, calc(2rem + 1vw), 6rem);
+  display: flex;
+  align-items: center;
+}
+
+img {
+  border-radius: 50%;
+  width: 50px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.right-side {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+}
+
+.home {
+  display: flex;
+}
+
+.home > svg {
+  fill: white;
+  height: clamp(1rem, calc(1rem + 1vw), 3rem);
+  margin-right: 1rem;
+}
+
+.profile {
+  display: flex;
+}
+
+.profile > svg {
+  fill: white;
+  height: clamp(1rem, calc(1rem + 1vw), 3rem);
+  margin-right: 1rem;
+}
+
+.messages {
+  display: flex;
+}
+
+.messages > svg {
+  fill: white;
+  height: clamp(1rem, calc(1rem + 1vw), 3rem);
+  margin-right: 1rem;
+}
+
+.history {
+  display: flex;
+}
+
+.history > svg {
+  fill: white;
+  height: clamp(1rem, calc(1rem + 1vw), 3rem);
+  margin-right: 1rem;
+}
+
+.tasks {
+  display: flex;
+}
+
+.tasks > svg {
+  fill: white;
+  height: clamp(1rem, calc(1rem + 1vw), 3rem);
+  margin-right: 1rem;
+}
+
+.support {
+  display: flex;
+}
+
+.support > svg {
+  fill: white;
+  height: clamp(1rem, calc(1rem + 1vw), 3rem);
+  margin-right: 1rem;
+}
+
+.settings {
+  display: flex;
+}
+
+.settings > svg {
+  fill: white;
+  height: clamp(1rem, calc(1rem + 1vw), 3rem);
+  margin-right: 1rem;
+}
+
+.communities {
+  display: flex;
+  margin-top: 1.5rem;
+}
+
+.communities > svg {
+  fill: white;
+  height: clamp(1rem, calc(1rem + 1vw), 3rem);
+  margin-right: 1rem;
+}
+
+.privacy {
+  display: flex;
+}
+
+.privacy > svg {
+  fill: white;
+  height: clamp(1rem, calc(1rem + 1vw), 3rem);
+  margin-right: 1rem;
+}
+
+.bell {
+  height: clamp(1rem, calc(1rem + 1vw), 3rem);
+  margin-right: 1rem;
+  align-self: center;
+  border-radius: 50%;
+  padding: 8px;
+}
+
+.bell:hover {
+  background-color: rgba(0, 0, 0, 0.173);
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.search-bar {
+  display: flex;
+}
+
+.search-bar > svg {
+  align-self: center;
+  margin-left: 10px;
+  margin-right: 8px;
+  height: clamp(1rem, calc(1rem + 1vw), 3rem);
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.search-bar > svg:hover {
+  background-color: rgba(0, 0, 0, 0.173);
+}
+
+input {
+  height: 1.5rem;
+  align-self: center;
+  padding-left: 10px;
+  padding-right: 10px;
+  width: clamp(300px, calc(300px + 5vw), 600px);
+  background-color: rgba(211, 211, 211, 0.188);
+  border-color: rgba(211, 211, 211, 0.603);
+  border-radius: 1.5rem;
+  border-style: groove;
+}
+
+.header-right {
+  display: flex;
+}
+
+.header-right > div {
+  align-self: center;
+  margin-left: 12px;
+  margin-right: 8px;
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+.me {
+  width: 90px;
+  height: auto;
+  margin-right: 16px;
+  margin-left: 16px;
+  margin-top: 8px;
+  margin-bottom: 25px;
+}
+
+.header-bottom {
+  display: flex;
+}
+.header-bottom > div {
+  align-self: center;
+}
+
+.greeting {
+  font-weight: bold;
+}
+.username {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+button {
+  background-color: rgb(48, 120, 255);
+  height: fit-content;
+  font-size: 1.3rem;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 16px;
+  padding-right: 16px;
+  color: white;
+  border-style: none;
+  border: none;
+  border-radius: calc(1rem + 10px);
+  margin-left: 1rem;
+}
+
+button:hover {
+  background-color: rgba(48, 120, 255, 0.57);
+}
+
+.buttons {
+  margin-left: auto;
+  margin-right: 24px;
+}
+
+.body {
+  display: flex;
+  background-color: lightgrey;
+  height: 100%;
+}
+
+.body-right {
+  width: 40vw;
+  display: flex;
+  flex-direction: column;
+  margin-right: 1rem;
+}
+
+.hover:hover {
+  background-color: rgba(0, 0, 0, 0.157);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1rem;
+  margin-left: 1rem;
+  margin-right: 1rem;
+}
+
+.project-grid > div > div > svg {
+  width: 20px;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.project-grid > div > div > svg:hover {
+  background-color: rgba(255, 0, 0, 0.519);
+}
+
+.project-grid > div {
+  background-color: white;
+  border-left: solid 8px orange;
+}
+
+.icons {
+  margin-left: auto;
+  margin-top: auto;
+  margin-right: 12px;
+  margin-bottom: 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  margin-left: 12px;
+  margin-right: 12px;
+  border-radius: 5%;
+}
+
+.card:hover {
+  background-color: rgba(106, 166, 204, 0.253);
+}
+
+.title {
+  font-weight: bold;
+  font-size: 2rem;
+  margin-left: 1rem;
+  margin-top: 16px;
+  margin-bottom: 10px;
+}
+
+p {
+  padding-top: 0;
+  margin-top: 0;
+  padding-left: 12px;
+  padding-right: 12px;
+  color: grey;
+}
+
+h3 {
+  padding-bottom: 0;
+  margin-bottom: 6px;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.flex {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex > div {
+  background-color: white;
+}
+
+.flex > div > h3 {
+  padding-left: 2rem;
+}
+
+.text {
+  font-size: 0.75rem;
+  color: grey;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-bottom: 2rem;
+}
+
+.side-card {
+  border-top: solid 1px grey;
+  padding: 16px;
+}
+
+.side-card:hover {
+  background-color: rgba(0, 0, 0, 0.173);
+}
+
+.border-top:hover {
+  background-color: rgba(0, 0, 0, 0.173);
+}
+
+.border-top {
+  border-radius: 1rem 1rem 0 0;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.border-bottom {
+  border-radius: 0 0 1rem 1rem;
+}
+
+.row {
+  display: flex;
+  padding: 16px;
+  align-items: center;
+}
+
+.row > img {
+  margin: 8px;
+}
+
+.right-container {
+  margin-bottom: 1rem;
+}
+
+.under-text {
+  color: grey;
+}
+
+.extra-padding {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.extra-padding:hover {
+  background-color: rgba(0, 0, 0, 0.173);
+}
